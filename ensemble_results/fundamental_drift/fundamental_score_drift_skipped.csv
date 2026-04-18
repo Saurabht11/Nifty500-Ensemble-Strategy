@@ -1,0 +1,72 @@
+symbol,status,result_announced_date,static_latest_score,train_rows,train_start_date,train_end_date,train_start_score,train_end_score,train_mean_score,train_min_score,train_max_score,train_range,train_net_change,train_std,test_rows,test_start_date,test_end_date,test_start_score,test_end_score,test_mean_score,test_min_score,test_max_score,test_range,test_net_change,test_std,mean_score_shift_test_minus_train,latest_score_shift_from_train_start,full_window_range,abs_test_net_change,abs_mean_shift,reason
+ACMESOLAR,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_train_or_test_rows train=0 test=151
+AADHARHFC,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_train_or_test_rows train=28 test=248
+ACUTAAS,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_feature_rows
+ABLBL,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_feature_rows
+CPPLUS,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_feature_rows
+AEGISLOG,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_train_or_test_rows train=15 test=247
+AEGISVOPAK,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_feature_rows
+AFCONS,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_train_or_test_rows train=0 test=158
+ABDL,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_train_or_test_rows train=0 test=244
+ARE&M,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_train_or_test_rows train=162 test=247
+ANTHEM,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_feature_rows
+ATHERENERG,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_feature_rows
+AIIL,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_train_or_test_rows train=43 test=247
+BAJAJHFL,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_train_or_test_rows train=0 test=192
+BELRISE,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_feature_rows
+BHARTIHEXA,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_train_or_test_rows train=49 test=248
+GROWW,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,missing_or_short_price_data
+BLUEJET,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_train_or_test_rows train=157 test=248
+FIRSTCRY,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_train_or_test_rows train=0 test=215
+CANHLIFE,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,missing_or_short_price_data
+CEMPRO,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,missing_or_short_price_data
+COHANCE,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_feature_rows
+DOMS,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_train_or_test_rows train=124 test=248
+EMCURE,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_train_or_test_rows train=0 test=233
+EMMVEE,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,missing_or_short_price_data
+GODIGIT,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_train_or_test_rows train=23 test=247
+HBLENGINE,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_feature_rows
+HDBFS,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_feature_rows
+HEXT,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_feature_rows
+HONASA,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_train_or_test_rows train=153 test=247
+HYUNDAI,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_train_or_test_rows train=0 test=167
+ICICIAMC,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,missing_or_short_price_data
+ITCHOTELS,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_feature_rows
+INDGN,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_train_or_test_rows train=30 test=248
+IREDA,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_train_or_test_rows train=139 test=248
+IGIL,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_feature_rows
+IKS,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_feature_rows
+JSWCEMENT,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_feature_rows
+JSWDULUX,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,missing_or_short_price_data
+JSWINFRA,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_train_or_test_rows train=173 test=247
+JAINREC,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,missing_or_short_price_data
+JYOTICNC,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_train_or_test_rows train=106 test=248
+LGEINDIA,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,missing_or_short_price_data
+LTFOODS,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_train_or_test_rows train=155 test=247
+LTM,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,missing_or_short_price_data
+THELEELA,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_feature_rows
+LENSKART,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,missing_or_short_price_data
+MEESHO,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,missing_or_short_price_data
+NTPCGREEN,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_feature_rows
+NIVABUPA,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_train_or_test_rows train=0 test=150
+OLAELEC,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_train_or_test_rows train=0 test=217
+ONESOURCE,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_feature_rows
+PWL,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,missing_or_short_price_data
+PINELABS,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,missing_or_short_price_data
+PIRAMALFIN,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,missing_or_short_price_data
+PREMIERENE,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_train_or_test_rows train=0 test=201
+SAGILITY,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_train_or_test_rows train=0 test=152
+SAILIFE,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_feature_rows
+ENRIN,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_feature_rows
+SWIGGY,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_train_or_test_rows train=0 test=151
+TBOTEK,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_train_or_test_rows train=28 test=248
+TATACAP,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,missing_or_short_price_data
+TMCV,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,missing_or_short_price_data
+TMPV,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,missing_or_short_price_data
+TATATECH,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_train_or_test_rows train=134 test=247
+TENNIND,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,missing_or_short_price_data
+TRAVELFOOD,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_feature_rows
+UNITDSPR,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_train_or_test_rows train=15 test=247
+URBANCO,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,missing_or_short_price_data
+VMM,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_feature_rows
+WAAREEENER,skipped,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,insufficient_train_or_test_rows train=0 test=163

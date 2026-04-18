@@ -1,0 +1,2 @@
+total_return,annualized_return,volatility,sharpe,max_drawdown,trades,win_rate,benchmark_total_return,benchmark_annualized_return,benchmark_volatility,benchmark_sharpe,benchmark_max_drawdown,alpha_vs_benchmark
+-0.01091724901552571,-0.01091724901552571,0.01594202619838238,-0.6848093761527922,-0.021849983389823024,10,0.4,-0.06513442133306435,-0.06513442133306435,0.17690259348252915,-0.3681937050826618,-0.22757735932363865,0.05421717231753864

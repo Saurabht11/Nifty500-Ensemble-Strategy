@@ -1,0 +1,2 @@
+entry_threshold,exit_threshold,total_return,annualized_return,sharpe_ratio,max_drawdown,win_rate,trades,alpha
+0.5,-0.5,0.04351170919505032,0.30146536157157255,0,-0.10208411400207318,0.3333333333333333,39,0.041381165401974895

@@ -1,0 +1,21 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+.venv/
+venv/
+env/
+
+# Large data files
+stock_data/
+Nifty500_data_financial.csv
+processed_stock_data.csv
+backtest_results.csv
+
+# Generated HTML dashboard (large)
+ensemble_dashboard.html
+
+.pytest_cache/
+.coverage
+htmlcov/

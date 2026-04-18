@@ -1,0 +1,8 @@
+pandas
+numpy
+scipy
+scikit-learn
+yfinance
+tqdm
+openpyxl
+matplotlib>=3.8.0

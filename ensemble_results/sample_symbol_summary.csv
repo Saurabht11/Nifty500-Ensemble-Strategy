@@ -1,0 +1,4 @@
+symbol,status,rows,first_signal_date,last_signal_date,technical_alpha,feature_selection_method,selected_feature_count,fundamental_score,selected_features
+RELIANCE,ok,248,2025-04-16,2026-04-16,0.0015998587196060573,relaxed_alpha_path,1,0.3330687964841109,Volatility_14
+TCS,ok,248,2025-04-16,2026-04-16,0.002329951810515372,relaxed_alpha_path,1,0.7208477011494253,Volume_Change
+INFY,ok,248,2025-04-16,2026-04-16,0.00035564803062231287,lasso_cv,6,0.6690069136750467,Lag1_Return;Lag5_Return;Lag10_Return;Volatility_14;MA50;Volume_Change

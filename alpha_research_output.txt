@@ -1,0 +1,75 @@
+Universe: 468 symbols
+6m return: mean=-2.87%, med=-5.72%
+
+=== RANK CORR with ret_6m (sorted by |corr|) ===
+  mom_6m              : +1.0000  n=468  ***
+  vs_ma200            : +0.9424  n=468  ***
+  dist_52w_hi         : +0.8700  n=468  ***
+  mom_3m              : +0.7077  n=468  ***
+  vs_ma50             : +0.3425  n=468  ***
+  fii_chg             : +0.3187  n=468  ***
+  inst_chg            : +0.3031  n=467  ***
+  opm_chg             : +0.2240  n=468  ***
+  de                  : +0.1833  n=468  ***
+  rsi_14              : +0.1669  n=468  ***
+  rev_g_q             : +0.1652  n=468  ***
+  vol_20d             : -0.1594  n=468  ***
+  npm                 : +0.1467  n=468  **
+  vol_ratio           : -0.1461  n=468  **
+  opm                 : +0.1331  n=468  **
+  rev_g               : -0.1087  n=467  **
+  mom_1m              : +0.0978  n=468  *
+  cash_quality        : +0.0926  n=468  *
+  pe                  : +0.0843  n=468  *
+  int_cov             : -0.0797  n=468  *
+  pb                  : +0.0765  n=468  *
+  roe                 : +0.0753  n=468  *
+  prom_pledge         : +0.0732  n=468  *
+  asset_turn          : -0.0639  n=467  *
+  accruals            : -0.0590  n=468  *
+  wc_turn             : +0.0371  n=468  
+  current_ratio       : -0.0352  n=443  
+  div_yield           : +0.0345  n=468  
+  roe_chg             : -0.0258  n=467  
+  roa_chg             : +0.0243  n=467  
+  cfo_roa             : +0.0227  n=468  
+  prom_chg            : -0.0192  n=468  
+  de_chg              : -0.0152  n=467  
+  np_g                : +0.0098  n=467  
+  fcf_yield           : +0.0051  n=468  
+  roa                 : +0.0030  n=468  
+
+=== QUINTILE SPREADS (6m return) ===
+  cfo_roa             : Q1= -4.19%  Q5= +0.02%  spread= +4.21%
+  accruals            : Q1= -1.53%  Q5= -4.09%  spread= -2.56%
+  fcf_yield           : Q1= -4.66%  Q5= -2.92%  spread= +1.74%
+  opm                 : Q1= -7.52%  Q5= +0.11%  spread= +7.64%
+  opm_chg             : Q1= -6.11%  Q5= +4.84%  spread=+10.95%
+  npm                 : Q1= -9.70%  Q5= -0.20%  spread= +9.50%
+  roe                 : Q1= -5.27%  Q5= +0.67%  spread= +5.94%
+  roe_chg             : Q1= -3.10%  Q5= -3.99%  spread= -0.89%
+  roa                 : Q1= -1.84%  Q5= -1.42%  spread= +0.42%
+  roa_chg             : Q1= -3.36%  Q5= -0.21%  spread= +3.15%
+  de                  : Q1= -5.88%  Q5= +2.39%  spread= +8.28%
+  de_chg              : Q1= +0.69%  Q5= +0.52%  spread= -0.17%
+  rev_g               : Q1= -1.74%  Q5= -9.24%  spread= -7.51%
+  rev_g_q             : Q1= -5.54%  Q5= +2.51%  spread= +8.04%
+  np_g                : Q1= -4.19%  Q5= -2.89%  spread= +1.30%
+  fii_chg             : Q1=-11.22%  Q5= +6.53%  spread=+17.75%
+  inst_chg            : Q1=-10.48%  Q5= +3.81%  spread=+14.29%
+  int_cov             : Q1= -0.55%  Q5= -3.42%  spread= -2.87%
+  pe                  : Q1= -1.77%  Q5= +4.52%  spread= +6.29%
+  pb                  : Q1= -1.97%  Q5= +1.83%  spread= +3.80%
+  current_ratio       : Q1= -4.06%  Q5= -5.55%  spread= -1.49%
+  asset_turn          : Q1= -1.80%  Q5= -6.16%  spread= -4.36%
+  div_yield           : Q1= -8.49%  Q5= -1.82%  spread= +6.67%
+  wc_turn             : Q1= -1.49%  Q5= +0.44%  spread= +1.94%
+  mom_1m              : Q1= -5.97%  Q5= +1.08%  spread= +7.05%
+  mom_3m              : Q1=-19.64%  Q5=+19.54%  spread=+39.18%
+  mom_6m              : Q1=-25.94%  Q5=+26.58%  spread=+52.52%
+  vs_ma50             : Q1=-10.84%  Q5=+10.26%  spread=+21.10%
+  vs_ma200            : Q1=-24.64%  Q5=+25.27%  spread=+49.91%
+  dist_52w_hi         : Q1=-23.42%  Q5=+21.83%  spread=+45.26%
+  vol_ratio           : Q1= -0.08%  Q5= -7.54%  spread= -7.46%
+  rsi_14              : Q1= -4.25%  Q5= +7.40%  spread=+11.65%
+  vol_20d             : Q1= -2.45%  Q5= -6.40%  spread= -3.95%
